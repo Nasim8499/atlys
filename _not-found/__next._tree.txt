@@ -1,0 +1,4 @@
+:HL["/atlys/_next/static/chunks/1mbtm72fdzqep.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"vR0qu9nKKm9AIb3Thf6yz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
